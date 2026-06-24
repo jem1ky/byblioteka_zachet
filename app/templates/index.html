@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Flow</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">Digital Library Desk</p>
+                <h1>Library Flow</h1>
+                <p class="hero-text">
+                    Удобный браузерный каталог для добавления, поиска и хранения книг
+                    в одном аккуратном пространстве.
+                </p>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <span class="stat-label">Всего книг</span>
+                    <strong id="book-count">0</strong>
+                </div>
+                <div class="stat-card accent">
+                    <span class="stat-label">Хранилище</span>
+                    <strong>Локальный файл</strong>
+                </div>
+            </div>
+        </header>
+
+        <main class="content-grid">
+            <section class="panel panel-form">
+                <div class="panel-head">
+                    <p class="panel-kicker">Добавление</p>
+                    <h2>Новая книга</h2>
+                </div>
+
+                <form id="book-form" class="book-form">
+                    <label>
+                        <span>Название</span>
+                        <input id="title" name="title" type="text" placeholder="Например, Мастер и Маргарита" required>
+                    </label>
+                    <label>
+                        <span>Автор</span>
+                        <input id="author" name="author" type="text" placeholder="Например, Михаил Булгаков" required>
+                    </label>
+                    <label>
+                        <span>Год издания</span>
+                        <input id="year" name="year" type="number" min="1" placeholder="Например, 1967" required>
+                    </label>
+                    <button type="submit">Сохранить книгу</button>
+                </form>
+
+                <div id="form-message" class="message" aria-live="polite"></div>
+            </section>
+
+            <section class="panel panel-library">
+                <div class="panel-head row">
+                    <div>
+                        <p class="panel-kicker">Каталог</p>
+                        <h2>Поиск и просмотр</h2>
+                    </div>
+                    <label class="search-box">
+                        <span class="search-label">Поиск</span>
+                        <input id="search-input" type="search" placeholder="Название или автор">
+                    </label>
+                </div>
+
+                <div id="library-state" class="library-state">Загружаем каталог...</div>
+                <div id="books-grid" class="books-grid"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
