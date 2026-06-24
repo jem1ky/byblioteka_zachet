@@ -16,7 +16,7 @@ STATIC_DIR = BASE_DIR / "app" / "static"
 DELIMITER = ";"
 APP_TITLE = "Library Flow"
 HOST = "127.0.0.1"
-PORT = 8000
+PORT = 8081
 """,
     "app/models/book.py": """from dataclasses import dataclass
 
@@ -746,7 +746,7 @@ fetchBooks();
 python main.py
 ```
 
-После запуска открой в браузере `http://127.0.0.1:8000`.
+После запуска открой в браузере `http://127.0.0.1:8081`.
 
 ## Генератор структуры
 

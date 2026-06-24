@@ -9,4 +9,4 @@ STATIC_DIR = BASE_DIR / "app" / "static"
 DELIMITER = ";"
 APP_TITLE = "Library Flow"
 HOST = "127.0.0.1"
-PORT = 8000
+PORT = 8081
